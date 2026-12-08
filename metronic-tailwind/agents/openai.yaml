@@ -1,0 +1,4 @@
+interface:
+  display_name: "Metronic Tailwind"
+  short_description: "Build Metronic HTML, React, KTUI, and ReUI v1 interfaces"
+  default_prompt: "Use $metronic-tailwind to identify my Metronic edition and integrate the component using its existing UI stack."
