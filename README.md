@@ -1,6 +1,6 @@
 # Metronic Tailwind Agent Skill
 
-Version 1.0.0
+Version 1.1.0
 
 An independent Agent Skill for developing and maintaining Metronic Tailwind HTML, Metronic React (Vite), standalone KTUI, and ReUI v1 projects. It identifies the installed edition and points the agent to the corresponding components, integration guidance and APIs.
 
@@ -16,7 +16,12 @@ Copy the entire `metronic-tailwind` directory from this release or the extracted
 
 ## Documentation coverage
 
-The [source index](metronic-tailwind/references/docs-index.md) covers 277 public documentation pages. It identifies the canonical component API, the official framework guide and known gaps in upstream links. The [ReUI v1 catalog](metronic-tailwind/references/reui-catalog.md) includes 106 checked registry payloads and references for public blocks. The [dependency map](metronic-tailwind/references/dependencies.md) documents common version and API mismatches.
+The [source index](metronic-tailwind/references/docs-index.md) covers 277 public documentation pages. The [dependency map](metronic-tailwind/references/dependencies.md) documents API ownership and version differences.
+
+- [Metronic HTML](metronic-tailwind/references/metronic-html-components.md) covers all 52 documented HTML components with implementation owners and guides for the Metronic-specific wrappers.
+- [Metronic React](metronic-tailwind/references/metronic-react-modules.md) covers the public app architecture, layouts, routing, providers, auth, hooks and Vite concepts. Exact file inventories for licensed demos depend on the local copy.
+- [KTUI 1.2.7](metronic-tailwind/references/ktui-components/index.md) covers all 51 component directories, including 29 runtime entries and 22 style-only modules. It records methods, options, selectors, event names and CSS classes.
+- [ReUI v1](metronic-tailwind/references/reui-components/index.md) covers all 106 documented components, their public exports and prop keys, and 658 available registry payloads for components, examples, public blocks and reachable dependencies. It records unavailable items separately.
 
 ## Release
 

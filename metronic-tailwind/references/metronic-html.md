@@ -47,4 +47,4 @@
 | [Leaflet](https://keenthemes.com/metronic/tailwind/docs/plugins/leaflet) | Reserve map height, preserve tile attribution, and update size after its container becomes visible. Use bundled Esri support only where the project needs it. |
 | [DataTables.net](https://keenthemes.com/metronic/tailwind/docs/plugins/datatables-net) | Initialize the DataTables library directly with the theme's stylesheet. Match its server protocol and load FixedHeader separately if used. |
 
-Use the [HTML component index](docs-index.md#metronic-tailwind-html) for the other component pages and their KTUI handoffs. Use the [official license guide](https://keenthemes.com/metronic/tailwind/docs/getting-started/license) for questions about distribution of the commercial theme.
+Use the [52-component Metronic HTML reference](metronic-html-components.md) for the owner and implementation details of every public component page. Use the [official license guide](https://keenthemes.com/metronic/tailwind/docs/getting-started/license) for questions about distribution of the commercial theme.

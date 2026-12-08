@@ -7,7 +7,7 @@ description: >-
   dark mode, RTL, data grids, forms, and framework integrations. For Metronic
   8 Bootstrap or Metronic Next.js, route to that edition's own guides.
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Metronic Tailwind
@@ -18,10 +18,10 @@ Inspect the manifest and lockfile, CSS entrypoint, imports and a neighboring lay
 
 | Evidence | Follow |
 | --- | --- |
-| Metronic HTML assets, `core.bundle.js`, theme layout scripts, or `data-kt-*` inside a Metronic HTML integration | [Metronic HTML integration](references/metronic-html.md) plus [KTUI runtime](references/ktui.md) for delegated components |
-| Standalone `@keenthemes/ktui` | [KTUI runtime and component patterns](references/ktui.md) |
-| Metronic React, Vite, JSX and React Router | [Metronic React](references/metronic-react.md) plus [ReUI v1](references/reui-v1.md) for component changes |
-| ReUI v1 components or `@reui` registry items | [ReUI v1](references/reui-v1.md), using the primitive family already in the project |
+| Metronic HTML assets, `core.bundle.js`, theme layout scripts, or `data-kt-*` inside a Metronic HTML integration | [Metronic HTML integration](references/metronic-html.md) and [HTML component ownership](references/metronic-html-components.md) |
+| Standalone `@keenthemes/ktui` | [KTUI setup and lifecycle](references/ktui.md) and [KTUI component/API inventory](references/ktui-components/index.md) |
+| Metronic React, Vite, JSX and React Router | [Metronic React](references/metronic-react.md), [React application modules](references/metronic-react-modules.md) and the [ReUI v1 component APIs](references/reui-components/index.md) |
+| ReUI v1 components or `@reui` registry items | [ReUI v1 installation and patterns](references/reui-v1.md) and [component APIs by primitive family](references/reui-components/index.md) |
 | Metronic Next.js or Metronic 8 Bootstrap | Identify the installed edition and open the guide linked from the [Metronic documentation hub](https://keenthemes.com/metronic/docs). |
 
 Use the [documentation index](references/docs-index.md) to find a page for any component, plugin, integration, or guide. Use the [dependency map](references/dependencies.md) to identify the library that owns an API or asset.
@@ -40,3 +40,5 @@ Use the [documentation index](references/docs-index.md) to find a page for any c
 - Plain tables, KTUI `KTDataTable`, DataTables.net and ReUI Data Grid have distinct configuration, markup and server contracts. See [table ownership](references/dependencies.md#table-ownership).
 - The Metronic HTML stylesheet build and React's Vite build use different entrypoints. Derive commands from the manifest and lockfile for the selected package.
 - Attribution and links to the official documentation are sufficient when writing guidance. Use commercial Metronic files from the user's licensed project or download when the task needs them.
+
+For a component-specific request, open its family section to get the runtime class or React exports, configuration or prop keys, and relevant examples. Use the [versioned ReUI registry manifest](references/reui-components/registry.json) for auxiliary modules and declared dependencies. Search it by exact item ID, source path or export name.

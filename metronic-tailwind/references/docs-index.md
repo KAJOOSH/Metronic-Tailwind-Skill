@@ -2,6 +2,8 @@
 
 Reviewed 2026-12-08. Scope is the public Metronic Tailwind HTML, KTUI, Metronic React and ReUI v1 documentation. Confirm API signatures and defaults against the installed package and its matching documentation.
 
+Use the [Metronic HTML component guide](metronic-html-components.md), [Metronic React module guide](metronic-react-modules.md), [KTUI package inventory](ktui-components/index.md) and [ReUI v1 API inventory](reui-components/index.md) for implementation details.
+
 ## Metronic Tailwind HTML
 
 ### Setup and customization

@@ -2,6 +2,8 @@
 
 Browse the [v1 introduction](https://v1.reui.io/docs) and [official page index](https://v1.reui.io/llms.txt). The index uses historical unversioned links. The tables here point to the corresponding v1 pages.
 
+For exports, prop keys, auxiliary modules and all discovered registry example IDs, use the [ReUI v1 component/API references](reui-components/index.md).
+
 The registry column shows the primary item where the page gives one. If it only offers examples, use the example ID displayed on the page. Extra npm dependencies shown are from one verified v1 JSON item per component page. Common utilities (clsx, tailwind-merge, CVA and Lucide React) and registry dependencies are omitted from this column. Inspect the selected item JSON for the complete list.
 
 ## Getting Started

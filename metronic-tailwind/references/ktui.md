@@ -9,7 +9,7 @@
 | --- | --- |
 | Global UMD, `dist/ktui.min.js` | The distribution's browser globals and automatic discovery. Appropriate for static HTML already using that bundle. |
 | `@keenthemes/ktui/components/<name>` | Import the specific runtime class and initialize it once its markup exists. Verify the available public subpath. |
-| `@keenthemes/ktui/core` | Import several classes while controlling when initialization happens. |
+| `@keenthemes/ktui/core` | Import several classes without opting into automatic initialization on document ready. Version 1.2.7 still registers a browser-side Livewire navigation hook. |
 | `@keenthemes/ktui/init-all` | Explicit full-library initialization. Use the export or entrypoint documented for the installed version. |
 | `@keenthemes/ktui` | Legacy-compatible root mode with automatic initialization. Keep it when the application relies on that behavior. |
 
@@ -53,4 +53,4 @@ Keep the underlying field, accessible label, native form name and original selec
 - [Tabs](https://ktui.io/docs/tabs), [Accordion](https://ktui.io/docs/accordion), [Collapse](https://ktui.io/docs/collapse) and [Stepper](https://ktui.io/docs/stepper) maintain different active state. For programmatic selection use the documented argument types and synchronize the actual visible panel.
 - [Scrollable](https://ktui.io/docs/scrollable), [Scrollspy](https://ktui.io/docs/scrollspy), [Scrollto](https://ktui.io/docs/scrollto) and [Sticky](https://ktui.io/docs/sticky) need the correct scroll container. [Reparent](https://ktui.io/docs/reparent) moves existing DOM at breakpoints, so check which component owns the element before introducing framework rerenders. [Carousel](https://ktui.io/docs/carousel) supports keyboard, drag, snap, thumbnails, autoplay and RTL through its own markup and options.
 
-Find every styling and behavior page in the [KTUI index](docs-index.md#ktui). For feature availability use the [KTUI changelog](https://ktui.io/docs/changelog) and installed package.
+Find all 29 runtime entries, their methods, configuration keys, selectors, events, and the 22 style-only modules in the [KTUI component and module inventory](ktui-components/index.md). The [public documentation index](docs-index.md#ktui) links the official examples. For feature availability use the [KTUI changelog](https://ktui.io/docs/changelog) and installed package.
